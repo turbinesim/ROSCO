@@ -22,5 +22,6 @@ dependencies:
   - zeromq
   - openfast=4.2
   - openfast-io=4.2
+  - polars>=0.18,<0.20
   - pip:
     - control
